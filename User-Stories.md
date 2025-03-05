@@ -1,1 +1,1 @@
-[As a user I want to be able to move around.](https://anu365-my.sharepoint.com/:w:/g/personal/u7119288_anu_edu_au/Ef0CR097FFFOnvAV2fHECJYB7NsKkuQy-hZIFH0-lFRCFQ?e=HkQ9CY)
+[User stories link](https://anu365-my.sharepoint.com/:w:/g/personal/u7119288_anu_edu_au/Ef0CR097FFFOnvAV2fHECJYB7NsKkuQy-hZIFH0-lFRCFQ?e=HkQ9CY)
