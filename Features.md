@@ -8,6 +8,12 @@ Game System:
 - Inventory system
 - Streamlined controls 
 - Death system
+- Tutorial
+- Interacting with objects
+- Responsive controls
+- Bug free
+- Powerups
+- Real time status (e.g health)
 
 Art:
 - Intriguing story
@@ -19,6 +25,8 @@ Art:
 - Good music
 - Good SFX 
 - Useful Hud 
+- Unique characters
+- War crimes
 
 
 Rickroll???
