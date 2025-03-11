@@ -1,3 +1,3 @@
 For <ins>great gamer who seek engaging eperience</ins>. The <ins>NAME</ins> we are making is <ins>a video game that demonstrates unique ideas and fine art</ins>, that <ins>attract gamers' attention in specific game genre and gameplay</ins>. Unlike <ins>other game in the market which focus on traditional features such as battle system</ins>, our product <ins>offers game players with experience in interaction and communication</ins>
 
-* just a draft, waited to be change and improved
+* just a draft, waited to be changed and improved
