@@ -1,5 +1,3 @@
-# Personas:
-
 ## Jack
 Jack, age 15 is a high-school student in the USA, he has good grades, good friends and recently got a Windows computer for his birthday. Since Jack has never had a Windows computer before, he doesn’t have a lot of experience with PC gaming, instead he’s used to playing with a controller on the family Playstation. Jack isn’t fully aware of the concepts like Capitalism or Corporate Totalitarianism, however he has played/heard of other games with similar themes.
 
