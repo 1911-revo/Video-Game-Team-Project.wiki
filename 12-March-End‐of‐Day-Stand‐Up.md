@@ -71,11 +71,14 @@
 
 ### Harrison
 - **Completed:**
-  - ...
+  - Designed a Game Proposal.
+  - Voted on a Game Proposal.
 - **Roadblocks:**
-  - ...
+  - None
 - **Next up:**
-  - ...
+  - Personas.
+  - Setting up Unity on my computer.
+  - Refine the game proposal and come up with more details.
 
 ### Toby
 - **Completed:**
