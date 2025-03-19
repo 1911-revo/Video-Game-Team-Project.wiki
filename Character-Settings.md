@@ -1,5 +1,5 @@
 # Main Characters
-_**J_**_
+_J__
 
 J_ is a genetically enhanced ex-law enforcement officer who left their position after "The Long Night" in which law enforcement was tasked with killing a large number of political opponents that opposed the current regime. After this event, J_ became disillusioned with working in law enforcement, and began to question the regime.
 
