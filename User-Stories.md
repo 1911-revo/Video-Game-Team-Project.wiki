@@ -3,3 +3,5 @@
 [User story summary](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Features)
 
 [Personas](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Personas)
+
+[Scenarios](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Scenarios)
