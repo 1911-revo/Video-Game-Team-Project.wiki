@@ -1,1 +1,7 @@
-Welcome to the Video-Game-Team-Project wiki!
+### Welcome to the Video-Game-Team-Project wiki!
+
+
+Links:
+[Gameplay](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Gameplay)
+[User Stories](https://github.com/1911-revo/Video-Game-Team-Project/wiki/User-Stories)
+[Product Vision](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Product-Vision)
