@@ -1,5 +1,6 @@
 ## Example view:
-TBA
+![IMG_20250319_105216](https://github.com/user-attachments/assets/3da1c96c-405e-4ff3-b9fe-2fc341ac5cab)
+
 
 ## Overview:
  - Everything happens on a computer monitor, and the game is happening from the view of some sort of government/company official.
