@@ -30,3 +30,6 @@ Different "levels" of enemies:
 ## Environment
  - Different environment statuses (extended feature), e.g turning off lights / fog of war
  - Potentially hiding spots???
+
+## Ending
+You get a certain number of decisions you make throughout the game, each decision affects a hidden value (lets call it "ending_value"). Each decision you make can either push the ending value positive or negative, if your final ending value is above/below a certain threshold you get one of three endings.
