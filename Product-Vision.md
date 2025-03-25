@@ -1,3 +1,1 @@
-For <ins>great gamer who seek engaging eperience</ins>. The <ins>NAME</ins> we are making is <ins>a video game that demonstrates unique ideas and fine art</ins>, that <ins>attract gamers' attention in specific game genre and gameplay</ins>. Unlike <ins>other game in the market which focus on traditional features such as battle system</ins>, our product <ins>offers game players with experience in interaction and communication</ins>
-
-* just a draft, waited to be changed and improved
+For video game players who seek engaging eperience and attractive story. The video game we are making is a top-down view role-playing game which demonstrates unique ideas and fine art, that attracts gamers' attention in immersive gameplay within chanllenging game environment. Unlike most independent games in the market focus on traditional battle system, our provides multiple choices for players to complete each mission combined with influence in game story. 
