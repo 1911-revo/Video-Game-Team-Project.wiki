@@ -7,6 +7,10 @@ Links:
 
 [User Stories](https://github.com/1911-revo/Video-Game-Team-Project/wiki/User-Stories)
 
+[Personas](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Personas)
+
+[Scenarios](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Scenarios)
+
 [Product Vision](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Product-Vision)
 
 [Base Game Proposal](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Base-Game-Proposal)
