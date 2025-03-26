@@ -1,1 +1,0 @@
-[Intro Mission](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Intro-Mission-Script)
