@@ -86,6 +86,8 @@ For each mission, player need to make a choice based on their decision, the choi
 
 # Each Mission Chain in Details
 
+## INTRO: A Strange Mission with J___
+
 ## EAC
 
 ### A1: EAC Production Line Infrastructure
