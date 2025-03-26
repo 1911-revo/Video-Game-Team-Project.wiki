@@ -38,10 +38,22 @@ A military company specialising in genetic/cybernetic augmentation and mass weap
 
 # Characters
 
-(https://github.com/1911-revo/Video-Game-Team-Project/wiki/Character-Settings)
+[Character Settings](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Character-Settings)
 
 # General Story Outline
 
 For this game, the general game flow is based on the following concepts:
-1. The game start with an INTRO which also plays as a tutorial
-2. After intro, there are 3 missions can be chosen based on player's intension, followed by a temporal final stage
+
+## Intro/Tutorial
+
+The game start with an INTRO which also plays as a tutorial. With some stories introduces both the main character J___ and intro story
+
+Key item:
+* J___
+* United Guard (UG)
+* Document cause problem
+* 
+
+## Main Game 
+
+After intro, there are 3 missions can be chosen based on player's intension, followed by a temporal final stage
