@@ -1,20 +1,20 @@
 ![IMG_20250326_114329](https://github.com/user-attachments/assets/9fe2978d-5311-4e60-954a-a0db9fa802d3)
 ![IMG_20250326_114336](https://github.com/user-attachments/assets/d0efbbe9-d115-4089-bbb3-a68464083a51)
-#Concepts and Settings for story 
+# Concepts and Settings for story 
 
-##World 
+## World 
 
 The World is a Earth-like planet with both ocean and land, nations with different cultures and technology levels lives together. Occationally wars and conflicts occur between different countries, though in most cases there exists a wired, stable and long-lasting balance within the world. 
 
-##United Republic of the New World (URNW)
+## United Republic of the New World (URNW)
 
 A democratic country with one government controls everything. In fact, the government is owned by four giant companies who also manipulate the whole society in all aspects. Citizens lives in a information chamber with no right and accesses to other parts of the world - not just physical accesses, but also accesses to information
 
-##Resistance Force (R-Force)
+## Resistance Force (R-Force)
 
 A force held by a mysterious person Mr.X, who has no background information, image, identity even proof of his existence. R-force as an HQ and mulitple small supply stations that hide from the companies and their controlled government forces. The goal of R-force is igniting a revolution within the public who are controlled and brain-washed by the capitalist destopia. 
 
-##Companies
+## Companies
 
 Electric Automotive Co (EAC)
 
@@ -40,7 +40,7 @@ A military company specialising in genetic/cybernetic augmentation and mass weap
 
 (https://github.com/1911-revo/Video-Game-Team-Project/wiki/Character-Settings)
 
-#General Story Outline
+# General Story Outline
 
 For this game, the general game flow is based on the following concepts:
 1. The game start with an INTRO which also plays as a tutorial
