@@ -15,4 +15,6 @@ Links:
 
 [Base Game Proposal](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Base-Game-Proposal)
 
+[Game Story Outline](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Game-Story-Outline)
+
 [Sub-Teams](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Sub-Teams)
