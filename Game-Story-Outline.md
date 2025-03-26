@@ -20,7 +20,7 @@ A force held by a mysterious person Mr.X, who has no background information, ima
 
 The only car manufacturer allowed to operate within [country]. Everyone that can afford a car drives an EAC. Many individuals that opposed the regime and own an EAC are killed by their vehicles, however this isn't known by the majority of citizens, and is only implied in game.
 
-### Jensen Pharmaceuticals
+### Jensen Pharmaceuticals (JP)
 
 The largest Pharmaceuticals company in the world, this company is leagues ahead of every other drug company in the world. They use their influence in the government to forbid the sale of generic-branded medication, and later in the story it is revealed that they have human "farms". In these farms, Jensen purposely infects lab-grown people with various genetic and pathogenic diseases so they can test the effectiveness of new medications.
 
@@ -28,11 +28,11 @@ The largest Pharmaceuticals company in the world, this company is leagues ahead 
 
 A subsidiary of Jensen Pharmaceuticals, [Country] Health Co is a medical insurance company focused on furthering Jensen's goals. They do this via only supporting Jensen drugs on their insurance plan, as well as Jensen approved hospitals and doctors.
 
-### The Friendly News Co
+### The Friendly News Co (FN)
 
 A vile corporation with the sole goal of promoting disinformation and furthering the goals of the other major corporations. TFNC controls the large majority of social media, news networks and advertisements. They receive large amounts of money from every other corporation to keep people complacent and persecute groups of people that may cause unrest.
 
-### United Guard
+### United Guard (UG)
 
 A military company specialising in genetic/cybernetic augmentation and mass weapon production. Law enforcement in [country] uses military grade weapons supplied by United Guard, as well as genetically modified soldiers.
 
@@ -49,11 +49,32 @@ For this game, the general game flow is based on the following concepts:
 The game start with an INTRO which also plays as a tutorial. With some stories introduces both the main character J___ and intro story
 
 Key item:
-* J___
+* J___ the genetically modified officer
 * United Guard (UG)
-* Document cause problem
-* 
+* In-game item that causes problem in story
+* A choice that not influences game story
 
 ## Main Game 
 
-After intro, there are 3 missions can be chosen based on player's intension, followed by a temporal final stage
+For now, we separate the whole story into mission chains, each contains 3 sub-missions. 
+
+EAC -> Mission Chain A, contains A1, A2, A3
+
+JP -> Mission Chain B, contains B1, B2, B3
+
+UG -> Mission Chain C, contains C1, C2, C3 
+
+FN -> Boss Chain D, contains D1, D2
+
+After intro, A1, B1 and C1 can be playes in the sequence based on player's perference. 
+
+D1 is unlocked after player passes A1, B1 and C1. 
+
+A2, B2, C2 is unlocked after player passses D1
+
+A3, B3, C3 is unlocked after player passes their pre mission
+
+D2 is unlocked after player passes the 3 mission chains
+
+For each mission, player need to make a choice based on their decision, the choice has clear or vague intension, but each 'correct' choice will affect ending. 
+
