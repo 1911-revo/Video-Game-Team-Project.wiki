@@ -78,3 +78,36 @@ D2 is unlocked after player passes the 3 mission chains
 
 For each mission, player need to make a choice based on their decision, the choice has clear or vague intension, but each 'correct' choice will affect ending. 
 
+* lower than n1 'correct' choices leads to bad end
+
+* between n1 'correct' choices and n2 'correct' choices leads to normal ending
+
+* highter than n2 'correct' choices leads to good ending
+
+# Each Mission Chain in Details
+
+## EAC
+
+### A1
+
+### A2 
+
+### A3 
+
+## JP
+
+### B1
+
+### B2
+
+### B3
+
+## UG
+
+### C1
+
+### C2
+
+### C3
+
+
