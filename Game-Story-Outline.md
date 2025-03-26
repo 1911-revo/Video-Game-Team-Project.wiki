@@ -14,6 +14,18 @@ A democratic country with one government controls everything. In fact, the gover
 
 A force held by a mysterious person Mr.X, who has no background information, image, identity even proof of his existence. R-force as an HQ and mulitple small supply stations that hide from the companies and their controlled government forces. The goal of R-force is igniting a revolution within the public who are controlled and brain-washed by the capitalist destopia. 
 
+### Commander (Mr.X)
+
+The one who organize the whole resistance force, with no appearance, no identity and no proof to exist. He occationally distribute Missions to Justice Officers and other members within the organization
+
+### Justice Officers
+
+A group of R-force members who has special abilities compared to other ordinary R-force members. Normally they are genetically modified human beings or cyborgs who have different types of improvements with their body, which means they are able to carry out dangerous missions independly without the help from other comrades who has no special abilities. 
+
+### Ordinary Fighters
+
+Most of them are just ordinary people with no special abilities and resources to fight aginst giant companies. They suffered from companies through their lives and finally realise the desappearing truth behind this capitalist destopia. In other words, they are just poor ones who want to fight back. They have nothing to leave in this world, they can give anything they have even life to reach the goal of beating giant companies. 
+
 ## Companies
 
 ### Electric Automotive Co (EAC)
