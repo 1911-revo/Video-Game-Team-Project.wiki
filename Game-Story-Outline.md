@@ -88,26 +88,32 @@ For each mission, player need to make a choice based on their decision, the choi
 
 ## EAC
 
-### A1
+### A1: EAC Production Line Infrastructure
 
-### A2 
+### A2: Contanminating Power Plant/Stations
 
-### A3 
+### A3: EAC Factory
 
 ## JP
 
-### B1
+### B1: Searching Clues in UNNW Health Co.
 
-### B2
+### B2: Break into the building of Jeson's Pharmaceuticals
 
-### B3
+### B3: In Jeson's Mysterious Laboratory
 
 ## UG
 
-### C1
+### C1: Local Base where J___ used to work 
 
-### C2
+### C2: Suburb Storage Station
 
-### C3
+### C3: Underground Prison and Giant Machine
+
+## FN
+
+### D1: Good Morning, URNW. (1st time break into FN Radio Station)
+
+### D2: Re: Good Morning, URNW. (2nd time break into FN Radio Station)
 
 
