@@ -16,23 +16,23 @@ A force held by a mysterious person Mr.X, who has no background information, ima
 
 ## Companies
 
-Electric Automotive Co (EAC)
+### Electric Automotive Co (EAC)
 
 The only car manufacturer allowed to operate within [country]. Everyone that can afford a car drives an EAC. Many individuals that opposed the regime and own an EAC are killed by their vehicles, however this isn't known by the majority of citizens, and is only implied in game.
 
-Jensen Pharmaceuticals
+### Jensen Pharmaceuticals
 
 The largest Pharmaceuticals company in the world, this company is leagues ahead of every other drug company in the world. They use their influence in the government to forbid the sale of generic-branded medication, and later in the story it is revealed that they have human "farms". In these farms, Jensen purposely infects lab-grown people with various genetic and pathogenic diseases so they can test the effectiveness of new medications.
 
-URNW Health Co
+### URNW Health Co
 
 A subsidiary of Jensen Pharmaceuticals, [Country] Health Co is a medical insurance company focused on furthering Jensen's goals. They do this via only supporting Jensen drugs on their insurance plan, as well as Jensen approved hospitals and doctors.
 
-The Friendly News Co
+### The Friendly News Co
 
 A vile corporation with the sole goal of promoting disinformation and furthering the goals of the other major corporations. TFNC controls the large majority of social media, news networks and advertisements. They receive large amounts of money from every other corporation to keep people complacent and persecute groups of people that may cause unrest.
 
-United Guard
+### United Guard
 
 A military company specialising in genetic/cybernetic augmentation and mass weapon production. Law enforcement in [country] uses military grade weapons supplied by United Guard, as well as genetically modified soldiers.
 
