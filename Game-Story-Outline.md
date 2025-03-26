@@ -100,6 +100,8 @@ For each mission, player need to make a choice based on their decision, the choi
 
 ## INTRO: A Strange Mission with J___
 
+[Dialogue for intro](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Intro-Mission-Script)
+
 ## EAC
 
 ### A1: EAC Production Line Infrastructure
