@@ -96,7 +96,7 @@ For each mission, player need to make a choice based on their decision, the choi
 
 * highter than n2 'correct' choices leads to good ending
 
-# Each Mission Chain in Details
+# Each Mission Chain with Mission Concept and Description
 
 ## INTRO: A Strange Mission with J___
 
