@@ -3,6 +3,8 @@
 
 Links:
 
+[Issue Template] (https://github.com/1911-revo/Video-Game-Team-Project/wiki/Issue-Template)
+
 [Gameplay](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Gameplay)
 
 [User Stories](https://github.com/1911-revo/Video-Game-Team-Project/wiki/User-Stories)
