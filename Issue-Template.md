@@ -11,9 +11,11 @@ milestone: ''
 dependencies: ''
 
 (remember to tag labels, assignees, dependencies and milestones, do not write them in)
----
+
+------
 ## Feature Overview
 Short precise description
+
 <References User Story #X>
 
 ## Requirements
