@@ -1,5 +1,5 @@
 ---
-title: "[Implement/Draw/Fix/Optimise] {Feature}"
+title: "[Implement/Draw/Write/Fix/Optimise] {Feature}"
 ---
 
 labels: [Coding/Art Team], [Sprint Number], Add whatever else such as epic
@@ -11,34 +11,18 @@ milestone: ''
 dependencies: ''
 
 (remember to tag labels, assignees, dependencies and milestones, do not write them in)
-
-
+---
 ## Feature Overview
-What the feature actually is lmao
+Short precise description
+<References User Story #X>
 
-## Technical Requirements
-- [ ] 
-- [ ] 
-- [ ] 
+## Requirements
+Technical requirements or design references; dependencies
 
-## Design References
-- 
+## Specification
+Detailed description, components, estimated effort, documentation requirements
 
-## Dependencies
-- 
-
-### Components
-- 
-
-### Estimated Effort
-Estimated time in hours: XX
-
-## Testing Plan
-<!-- Outline how this implementation should be tested -->
-- [ ] 
-- [ ] 
-
-## Documentation Requirements
-- [ ] 
+## Acceptance Criteria
+How will we know it's done? Testing plan, review requirements, etc
 
 ## Notes
