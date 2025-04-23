@@ -40,7 +40,7 @@ The largest Pharmaceuticals company in the world, this company is leagues ahead 
 
 A subsidiary of Jensen Pharmaceuticals, [Country] Health Co is a medical insurance company focused on furthering Jensen's goals. They do this via only supporting Jensen drugs on their insurance plan, as well as Jensen approved hospitals and doctors.
 
-### The Friendly News Co (FN)
+### The Friendly News Co (TFNC)
 
 A vile corporation with the sole goal of promoting disinformation and furthering the goals of the other major corporations. TFNC controls the large majority of social media, news networks and advertisements. They receive large amounts of money from every other corporation to keep people complacent and persecute groups of people that may cause unrest.
 
@@ -76,7 +76,7 @@ JP -> Mission Chain B, contains B1, B2, B3
 
 UG -> Mission Chain C, contains C1, C2, C3 
 
-FN -> Boss Chain D, contains D1, D2
+TFNC -> Boss Chain D, contains D1, D2
 
 After intro, A1, B1 and C1 can be playes in the sequence based on player's perference. 
 
@@ -126,10 +126,10 @@ For each mission, player need to make a choice based on their decision, the choi
 
 ### C3: Underground Prison and Giant Machine
 
-## FN
+## TFNC
 
-### D1: Good Morning, URNW. (1st time break into FN Radio Station)
+### D1: Good Morning, URNW. (1st time break into TFNC Radio Station)
 
-### D2: Re: Good Morning, URNW. (2nd time break into FN Radio Station)
+### D2: Re: Good Morning, URNW. (2nd time break into TFNC Radio Station)
 
 
