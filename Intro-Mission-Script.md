@@ -50,92 +50,10 @@ Player moves around and gets out of the open.
 [dialogue] Police Chief Johnson (angry): Return fire! Kill those scoundrels!
 
 [popup: use <Space> to shoot]
+Player shoots back and with the help of the other officers kill the rebels outside the house. The other officers walk into the house. [in-game speech: “Area secure. Entering the compound.”] The player follows them into the house. The other officers go into doors on the left and right, and the player is left alone with a door at the top of the screen.
 
-Player shoots back and with the help of the other officers kill the rebels outside the house. The other officers walk into the house. [in-game speech: “Area secure. Entering the compound.”] The player follows them into the house. The other officers go into doors on the left and right, and the player is left with the chief and a door at the top of the screen.
-
-### class selection
-
-[dialogue] Police Chief Johnson (serious): Soldier! What’s your specialisation?
-
-`<Tank>`
-
-[document]
-
-SOLDIER SUB-CLASSIFICATION: TANK
-
-[image]
-
-[description]
-
-`<THATS ME SIR>`
-
-`<CONSIDER OTHER OPTIONS>`
-
-[/document]
-
-
-
-`<Breach>`
-
-[document]
-
-SOLDIER SUB-CLASSIFICATION: BREACH
-
-[image]
-
-[description]
-
-`<THATS ME SIR>`
-
-`<CONSIDER OTHER OPTIONS>`
-
-[/document]
-
-
-
-`<Sharpshooter>`
-
-[document]
-
-SOLDIER SUB-CLASSIFICATION: SHARPSHOOTER
-
-[image]
-
-[description]
-
-`<THATS ME SIR>`
-
-`<CONSIDER OTHER OPTIONS>`
-
-[/document]
-
-
-
-`<Pyro>`
-
-[document]
-
-SOLDIER SUB-CLASSIFICATION: PYRO
-
-[image]
-
-[description]
-
-`<THATS ME SIR>`
-
-`<CONSIDER OTHER OPTIONS>`
-
-[/document]
-
-
-
-The player walks into the next room. What is inside depends on the class they chose. There’s some fight where the player is taught how to use the ability they chose.
-
-
-The player and chief split off and the player walks into a room alone. Here they see Junwei. 
-
+The player walks in, and here they see Junwei. 
 [in-game speech (player character): “It’s Junwei!”]
-
 He fires at the player but the player wins the fight easily. After shooting Junwei:
 
 
