@@ -11,6 +11,9 @@ Junwei (the Revolutionary)
 Car
 	Normal
 	Burning
+Karl
+	Tired
+	Bleeding
 ```
 
 Main menu file (mission) select, many greyed out options, and 00-introduction is selected. player selects it and it brings up security camera footage from the inside of a police riot van.
@@ -41,18 +44,21 @@ Description: Junwei is a despicable radical who has been engaging in dangerous a
 
 [/document]
 
+[dialogue] Karl (Tired): I can’t believe this. It was supposed to be our day off! Instead, they’re making us breach this damn guy’s house, and apparently I’m first through the door too! What a joke, right buddy?
+
 The van arrives at the house and the player jumps out. Immediately they begin to be shot at by enemy rebels. [in-game speech: “They’re here!”]
 
 [popup: use WASD to move]
-
 Player moves around and gets out of the open. 
 
 [dialogue] Police Chief Johnson (angry): Return fire! Kill those scoundrels!
 
 [popup: use <Space> to shoot]
-Player shoots back and with the help of the other officers kill the rebels outside the house. The other officers walk into the house. [in-game speech: “Area secure. Entering the compound.”] The player follows them into the house. The other officers go into doors on the left and right, and the player is left alone with a door at the top of the screen.
+Player shoots back and with the help of the other officers kill the rebels outside the house. The other officers spread out, but stays still and a pool of blood starts forming.
+[dialogue] Karl (bleeding): Partner! I’m hit bad. I’ll live, but I can’t breach the house. You’re gonna have to go in first. I’ve trained you well. Go get that bastard.
+<Breach the house>
 
-The player walks in, and here they see Junwei. 
+The player kicks the door in, and here they see Junwei. 
 [in-game speech (player character): “It’s Junwei!”]
 He fires at the player but the player wins the fight easily. After shooting Junwei:
 
