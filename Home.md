@@ -15,6 +15,8 @@ Links:
 
 [Product Vision](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Product-Vision)
 
+[Art Resources (OneDrive)](https://anu365-my.sharepoint.com/personal/u7466651_anu_edu_au/_layouts/15/onedrive.aspx?id=/personal/u7466651_anu_edu_au/Documents/COMP4500/Art%20Resources&ga=1)
+
 [Plot Documentation](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Plot-Documentation)
 
 [Sub-Teams](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Sub-Teams)
