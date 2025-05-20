@@ -20,3 +20,5 @@ Links:
 [Plot Documentation](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Plot-Documentation)
 
 [Sub-Teams](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Sub-Teams)
+
+[Risk Assesment](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Risk-Assessment)
