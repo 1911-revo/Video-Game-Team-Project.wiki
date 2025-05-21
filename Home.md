@@ -22,3 +22,5 @@ Links:
 [Sub-Teams](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Sub-Teams)
 
 [Risk Assesment](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Risk-Assessment)
+
+[Team Conflict Guide](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Handling-Team-Conflict)
