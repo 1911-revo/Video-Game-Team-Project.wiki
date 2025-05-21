@@ -8,6 +8,7 @@ As a genetically enhanced officer, J_ doesnt have useless emotion for his job wh
 ### Dr. Jensen
 
 Inspiration: [Crazy Geneticist](https://x.com/Jiankui_He)
+
 Crazy bio-scientist who has aspirations to change the world through ethically dubious means
 
 
