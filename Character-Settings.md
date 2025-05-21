@@ -5,6 +5,10 @@ J_ is a genetically enhanced ex-law enforcement officer who left their position 
 
 As a genetically enhanced officer, J_ doesnt have useless emotion for his job which only requires thinking and completing mission according to the most effective actions provided by his advanced logic thinking circuit. However, betray from his commander changes his life and begins stimulate his self-aware consciousness after experiencing all types of events that reveals the dark side of the world he lives...
 
+Dr. Jensen
+Inspiration: [Crazy Geneticist](https://x.com/Jiankui_He)
+Crazy bio-scientist who has aspirations to change the world through ethically dubious means
+
 
 # Other Characters (i.e. anyone you have dialogue with)
 Karl: a grizzled veteran of the force. He has a greying beard and a gruff expression.
