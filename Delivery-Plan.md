@@ -49,8 +49,8 @@
 - Polish inventory system
 
 **Acceptance Criteria:**
-- [ ] Title screen displays correctly with all UI elements
-- [ ] Inventory system UI polished
+- [x] Title screen displays correctly with all UI elements
+- [x] Inventory system UI polished
 
 ---
 
