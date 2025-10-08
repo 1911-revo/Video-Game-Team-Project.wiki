@@ -1,0 +1,158 @@
+# Game Project Delivery Plan
+
+**Submission Deadline:** October 22, 2025
+
+---
+
+## Week 1: October 8 - October 14
+
+### Documentation Setup
+**Priority:** HIGH
+
+**Tasks:**
+- Document main components (create comprehensive list)
+- Create README.md outline
+- Gather and upload all project documents to accessible location
+- Identify components requiring documentation
+
+**Acceptance Criteria:**
+- [ ] Component list completed and reviewed
+- [ ] README.md structure finalized with all sections (README is guidelines for )
+- [ ] Create delivery wiki page that links to important stuff
+- [ ] Create wiki page that links to all the lore documents
+- [ ] Create document that lists components requiring explanation or documentation (Can maybe complete week 2 instead)
+
+---
+
+### Project Planning
+**Priority:** HIGH
+
+**Tasks:**
+- Create delivery plan with priorities and acceptance criteria
+- Create GitHub issues for all delivery plan items
+- Assign issue priorities and labels
+
+**Acceptance Criteria:**
+- [ ] Delivery plan document completed
+- [ ] All tasks converted to GitHub issues
+- [ ] Issues properly labeled and prioritized
+
+---
+
+## Week 2: October 15 - October 21
+
+### Final Game Polishes
+**Priority:** HIGH
+
+**Tasks:**
+- Finish title screen
+- Polish inventory system
+
+**Acceptance Criteria:**
+- [ ] Title screen displays correctly with all UI elements
+- [ ] Inventory system UI polished
+
+---
+
+### Build & Testing
+**Priority:** CRITICAL
+
+**Tasks:**
+- Ensure all scenes added to Unity build settings
+- Build executable for Windows
+- Build executable for macOS
+- Test built versions on both platforms
+- Fix platform-specific bugs
+- Add code comments to main components
+
+**Acceptance Criteria:**
+- [ ] Ensure all needed scenes can be reached
+- [ ] Windows & mac executables built without errors
+- [ ] Game launches successfully on Windows
+- [ ] Game launches successfully on macOS
+- [ ] All core features work identically in build vs. editor
+- [ ] Build-specific bugs identified and resolved (May run into week 3)
+- [ ] Main scripts have good *enough* commenting (dont need to get too detailed at this point)
+
+---
+
+### Documentation Completion
+**Priority:** HIGH
+
+**Tasks:**
+- Complete README.md
+- Collate and simplify remaining documents
+- Create product vision document from existing materials
+- Document project hierarchy
+
+**Acceptance Criteria:**
+- [ ] README.md includes: project overview, installation, controls, features, credits
+- [ ] All supporting documents consolidated and clearly named
+- [ ] Product vision document completed
+- [ ] Project hierarchy documented with folder structure
+- [ ] Documentation written in clear, accessible language
+
+---
+
+### GitHub Organization
+**Priority:** HIGH
+
+**Tasks:**
+- Merge or prune old branches
+- Tag incomplete issues as "Not Planned"
+- Tidy up wiki
+- Format repository as public-facing project
+- Add contributing guidelines
+- Add appropriate license
+- Make repository public
+
+**Acceptance Criteria:**
+- [ ] All active branches merged or deleted
+- [ ] Only main/develop branches remain (plus any active feature branches)
+- [ ] Incomplete issues marked with "Not Planned" label
+- [ ] Wiki pages organized and up-to-date
+- [ ] README.md professional and complete
+- [ ] CONTRIBUTING.md file added
+- [ ] LICENSE file added (appropriate for project)
+- [ ] Repository rules configured
+- [ ] Repository visibility set to public
+- [ ] All sensitive information removed from commit history
+
+---
+
+## Week 3: October 22 (Submission Day)
+
+### Final Review & Submission
+**Priority:** CRITICAL
+
+**Tasks:**
+- Sign off all changes
+- Submit executable
+- Final GitHub review
+- Submit project
+
+**Acceptance Criteria:**
+- [ ] All team members approve final build
+- [ ] Download link tested and functional
+- [ ] GitHub repository reviewed for professionalism
+- [ ] All required documentation present and accessible
+- [ ] Submission confirmation received
+- [ ] All previous acceptance criteria complete (knowing some will 100% probably run overtime)
+
+---
+
+## Optional:
+**Tasks:**
+- Find Matthew
+
+**Acceptance Criteria:**
+- [ ] Found Matthew
+
+---
+
+## Priority Definitions
+
+- **CRITICAL:** Must be completed for successful submission
+- **HIGH:** Essential for project quality and completeness
+- **MEDIUM:** Important but can be adjusted if time constrained
+- **LOW:** Nice to have, defer if necessary
