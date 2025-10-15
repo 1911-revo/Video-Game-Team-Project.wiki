@@ -17,7 +17,7 @@
 
 **Acceptance Criteria:**
 - [ ] Component list completed and reviewed
-- [ ] README.md structure finalized with all sections (README is guidelines for )
+- [x] README.md structure finalized with all sections (README is guidelines for )
 - [ ] Create delivery wiki page that links to important stuff
 - [ ] Create wiki page that links to all the lore documents
 - [ ] Create document that lists components requiring explanation or documentation (Can maybe complete week 2 instead)
@@ -33,7 +33,7 @@
 - Assign issue priorities and labels
 
 **Acceptance Criteria:**
-- [ ] Delivery plan document completed
+- [x] Delivery plan document completed
 - [ ] All tasks converted to GitHub issues
 - [ ] Issues properly labeled and prioritized
 
@@ -66,9 +66,9 @@
 - Add code comments to main components
 
 **Acceptance Criteria:**
-- [ ] Ensure all needed scenes can be reached
+- [x] Ensure all needed scenes can be reached
 - [ ] Windows & mac executables built without errors
-- [ ] Game launches successfully on Windows
+- [x] Game launches successfully on Windows
 - [ ] Game launches successfully on macOS
 - [ ] All core features work identically in build vs. editor
 - [ ] Build-specific bugs identified and resolved (May run into week 3)
