@@ -1,11 +1,10 @@
 ### Welcome to the Video-Game-Team-Project wiki!
 
+
 [Character Settings](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Character-Settings)
-Test
 
 [Features](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Features)
 
-Test
 [Story Outline](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Game-Story-Outline)
 
 [Gameplay](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Gameplay)
