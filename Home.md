@@ -1,10 +1,15 @@
 ### Welcome to the Video-Game-Team-Project wiki!
 
 [Character Settings](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Character-Settings)
+
 [Features](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Features)
+
 [Story Outline](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Game-Story-Outline)
+
 [Gameplay](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Gameplay)
+
 [Intro Mission Script](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Intro-Mission-Script)
+
 [Intro Plot Draft](https://github.com/1911-revo/Video-Game-Team-Project/wiki/intro-vague-plot-draft-12th-march)
 
 
