@@ -18,8 +18,6 @@
 
 <h2>Additional Links</h2>
 
-[Art Resources](https://anu365-my.sharepoint.com/:f:/g/personal/u7466651_anu_edu_au/Elhij9ZpYOFKmh3RvkFPyGwBvvvaX6IPkseneYA5KzuLzQ?e=YAgJeu)
-
 [QA Guide](https://github.com/1911-revo/Video-Game-Team-Project/wiki/QA-Guide)
 
 [Issue Template](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Issue-Template)
