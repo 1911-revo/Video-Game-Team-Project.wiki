@@ -13,10 +13,10 @@
 
 [Intro Plot Draft](https://github.com/1911-revo/Video-Game-Team-Project/wiki/intro-vague-plot-draft-12th-march)
 
-
-Links:
 [Art Resources](https://anu365-my.sharepoint.com/:f:/g/personal/u7466651_anu_edu_au/Elhij9ZpYOFKmh3RvkFPyGwBvvvaX6IPkseneYA5KzuLzQ?e=YAgJeu)
 
+
+Links:
 [QA Guide](https://github.com/1911-revo/Video-Game-Team-Project/wiki/QA-Guide)
 
 [Issue Template](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Issue-Template)
