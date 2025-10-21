@@ -19,7 +19,7 @@
 - [ ] Component list completed and reviewed
 - [x] README.md structure finalized with all sections (README is guidelines for )
 - [ ] Create delivery wiki page that links to important stuff
-- [ ] Create wiki page that links to all the lore documents
+- [x] Create wiki page that links to all the lore documents
 - [ ] Create document that lists components requiring explanation or documentation (Can maybe complete week 2 instead)
 
 ---
@@ -34,8 +34,8 @@
 
 **Acceptance Criteria:**
 - [x] Delivery plan document completed
-- [ ] All tasks converted to GitHub issues
-- [ ] Issues properly labeled and prioritized
+- [x] All tasks converted to GitHub issues
+- [x] Issues properly labeled and prioritized
 
 ---
 
@@ -110,7 +110,7 @@
 - [ ] All active branches merged or deleted
 - [ ] Only main/develop branches remain (plus any active feature branches)
 - [ ] Incomplete issues marked with "Not Planned" label
-- [ ] Wiki pages organized and up-to-date
+- [x] Wiki pages organized and up-to-date
 - [ ] README.md professional and complete
 - [ ] CONTRIBUTING.md file added
 - [ ] LICENSE file added (appropriate for project)
