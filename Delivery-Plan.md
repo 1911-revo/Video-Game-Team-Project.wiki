@@ -18,8 +18,8 @@
 **Acceptance Criteria:**
 - [x] Component list completed and reviewed
 - [x] README.md structure finalized with all sections (README is guidelines for )
-- [x] Create delivery wiki page that links to important stuff
-- [x] Create wiki page that links to all the lore documents
+- [x] Create [delivery wiki](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Delivery-Plan) page that links to important stuff
+- [x] Create wiki page that links to all the [lore documents](https://github.com/1911-revo/Video-Game-Team-Project/wiki)
 - [x] Create document that lists components requiring explanation or documentation (Can maybe complete week 2 instead)
 
 ---
