@@ -18,9 +18,9 @@
 **Acceptance Criteria:**
 - [ ] Component list completed and reviewed
 - [x] README.md structure finalized with all sections (README is guidelines for )
-- [ ] Create delivery wiki page that links to important stuff
+- [x] Create delivery wiki page that links to important stuff
 - [x] Create wiki page that links to all the lore documents
-- [ ] Create document that lists components requiring explanation or documentation (Can maybe complete week 2 instead)
+- [x] Create document that lists components requiring explanation or documentation (Can maybe complete week 2 instead)
 
 ---
 
@@ -72,7 +72,7 @@
 - [ ] Game launches successfully on macOS
 - [ ] All core features work identically in build vs. editor
 - [ ] Build-specific bugs identified and resolved (May run into week 3)
-- [ ] Main scripts have good *enough* commenting (dont need to get too detailed at this point)
+- [x] Main scripts have good *enough* commenting (dont need to get too detailed at this point)
 
 ---
 
@@ -87,10 +87,10 @@
 
 **Acceptance Criteria:**
 - [ ] README.md includes: project overview, installation, controls, features, credits
-- [ ] All supporting documents consolidated and clearly named
+- [x] All supporting documents consolidated and clearly named
 - [ ] Product vision document completed
-- [ ] Project hierarchy documented with folder structure
-- [ ] Documentation written in clear, accessible language
+- [x] Project hierarchy documented with folder structure
+- [x] Documentation written in clear, accessible language
 
 ---
 
@@ -115,7 +115,7 @@
 - [ ] CONTRIBUTING.md file added
 - [ ] LICENSE file added (appropriate for project)
 - [ ] Repository rules configured
-- [ ] Repository visibility set to public
+- [x] Repository visibility set to public
 - [ ] All sensitive information removed from commit history
 
 ---
