@@ -86,7 +86,7 @@
 - Document project hierarchy
 
 **Acceptance Criteria:**
-- [ ] README.md includes: project overview, installation, controls, features, credits
+- [x] [README.md](https://github.com/1911-revo/Video-Game-Team-Project/blob/alpha/README.md) includes: project overview, installation, controls, features, credits
 - [x] All supporting documents consolidated and clearly named
 - [x] [Product vision](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Product-Vision) document completed
 - [x] Project hierarchy documented with folder structure
@@ -111,10 +111,10 @@
 - [ ] Only main/develop branches remain (plus any active feature branches)
 - [ ] Incomplete issues marked with "Not Planned" label
 - [x] Wiki pages organized and up-to-date
-- [ ] README.md professional and complete
-- [ ] CONTRIBUTING.md file added
-- [ ] LICENSE file added (appropriate for project)
-- [ ] Repository rules configured
+- [x] README.md professional and complete
+- [x] [CONTRIBUTING.md](https://github.com/1911-revo/Video-Game-Team-Project/blob/main/CONTRIBUTING.md) file added
+- [x] [LICENSE file added](https://github.com/1911-revo/Video-Game-Team-Project/blob/main/LICENSE) (appropriate for project)
+- [x] Repository rules configured
 - [x] Repository visibility set to public
 - [ ] All sensitive information removed from commit history
 
@@ -133,7 +133,7 @@
 
 **Acceptance Criteria:**
 - [ ] All team members approve final build
-- [ ] Download link tested and functional
+- [x] Download link tested and functional
 - [ ] GitHub repository reviewed for professionalism
 - [ ] All required documentation present and accessible
 - [ ] Submission confirmation received
