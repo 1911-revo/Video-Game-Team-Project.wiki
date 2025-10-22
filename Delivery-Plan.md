@@ -10,13 +10,13 @@
 **Priority:** HIGH
 
 **Tasks:**
-- Document main components (create comprehensive list)
+- [Document main components](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Script-Descriptions) (create comprehensive list)
 - Create README.md outline
 - Gather and upload all project documents to accessible location
 - Identify components requiring documentation
 
 **Acceptance Criteria:**
-- [ ] Component list completed and reviewed
+- [x] Component list completed and reviewed
 - [x] README.md structure finalized with all sections (README is guidelines for )
 - [x] Create delivery wiki page that links to important stuff
 - [x] Create wiki page that links to all the lore documents
@@ -67,11 +67,11 @@
 
 **Acceptance Criteria:**
 - [x] Ensure all needed scenes can be reached
-- [ ] Windows & mac executables built without errors
+- [x] [Windows & mac executables built without errors](https://github.com/1911-revo/Video-Game-Team-Project/releases/tag/alpha-2)
 - [x] Game launches successfully on Windows
-- [ ] Game launches successfully on macOS
-- [ ] All core features work identically in build vs. editor
-- [ ] Build-specific bugs identified and resolved (May run into week 3)
+- [x] Game launches successfully on macOS
+- [x] All core features work identically in build vs. editor
+- [x] Build-specific bugs identified and resolved (May run into week 3)
 - [x] Main scripts have good *enough* commenting (dont need to get too detailed at this point)
 
 ---
@@ -107,16 +107,16 @@
 - Make repository public
 
 **Acceptance Criteria:**
-- [ ] All active branches merged or deleted
-- [ ] Only main/develop branches remain (plus any active feature branches)
-- [ ] Incomplete issues marked with "Not Planned" label
+- [x] All active branches merged or deleted
+- [x] Only main/develop branches remain (plus any active feature branches)
+- [x] Incomplete issues marked with "Not Planned" label
 - [x] Wiki pages organized and up-to-date
 - [x] README.md professional and complete
 - [x] [CONTRIBUTING.md](https://github.com/1911-revo/Video-Game-Team-Project/blob/main/CONTRIBUTING.md) file added
 - [x] [LICENSE file added](https://github.com/1911-revo/Video-Game-Team-Project/blob/main/LICENSE) (appropriate for project)
 - [x] Repository rules configured
 - [x] Repository visibility set to public
-- [ ] All sensitive information removed from commit history
+- [x] All sensitive information removed from commit history
 
 ---
 
@@ -132,12 +132,12 @@
 - Submit project
 
 **Acceptance Criteria:**
-- [ ] All team members approve final build
+- [x] All team members approve final build
 - [x] Download link tested and functional
-- [ ] GitHub repository reviewed for professionalism
-- [ ] All required documentation present and accessible
-- [ ] Submission confirmation received
-- [ ] All previous acceptance criteria complete (knowing some will 100% probably run overtime)
+- [x] GitHub repository reviewed for professionalism
+- [x] All required documentation present and accessible
+- [x] Submission confirmation received
+- [x] All previous acceptance criteria complete (knowing some will 100% probably run overtime)
 
 ---
 
