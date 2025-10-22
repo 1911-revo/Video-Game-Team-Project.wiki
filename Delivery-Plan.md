@@ -88,7 +88,7 @@
 **Acceptance Criteria:**
 - [ ] README.md includes: project overview, installation, controls, features, credits
 - [x] All supporting documents consolidated and clearly named
-- [ ] Product vision document completed
+- [x] [Product vision](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Product-Vision) document completed
 - [x] Project hierarchy documented with folder structure
 - [x] Documentation written in clear, accessible language
 
@@ -143,10 +143,10 @@
 
 ## Optional:
 **Tasks:**
-- Find Matthew
+- ~~Find Matthew~~
 
 **Acceptance Criteria:**
-- [ ] Found Matthew
+- [ ] ~~Found Matthew~~
 
 ---
 
