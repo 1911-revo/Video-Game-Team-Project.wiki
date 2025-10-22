@@ -18,6 +18,8 @@
 
 <h2>Additional Links</h2>
 
+[Major Script Descriptions](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Script-Descriptions)
+
 [Important Game Components](https://github.com/1911-revo/Video-Game-Team-Project/wiki/Potentially-Confusing-Components)
 
 [QA Guide](https://github.com/1911-revo/Video-Game-Team-Project/wiki/QA-Guide)
